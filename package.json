@@ -1,0 +1,23 @@
+{
+  "name": "cmp.c",
+  "version": "20.2025.8",
+  "description": "An implementation of the MessagePack serialization format in C / msgpack.org[C]; Charlie Gunyon (2014).",
+  "keywords": [
+    "c",
+    "library",
+    "messagepack",
+    "msgpack",
+    "serialization",
+    "data format"
+  ],
+  "homepage": "https://github.com/nodef/cmp.c#readme",
+  "bugs": {
+    "url": "https://github.com/nodef/cmp.c/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodef/cmp.c.git"
+  },
+  "license": "MIT",
+  "main": "cmp.h"
+}
